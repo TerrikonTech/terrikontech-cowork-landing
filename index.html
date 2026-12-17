@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TerrikonTech Cowork — ИИ-агенты для документов, систем и кода</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" id="loader">
+    <div class="loader-box">
+      <div class="loader-title">TerrikonTech <b>Cowork</b></div>
+      <div class="loader-bar"><i id="loaderFill"></i></div>
+      <div class="loader-text" id="loaderText">Загружаю сцену…</div>
+    </div>
+  </div>
+
+  <video id="film" src="video/master.mp4" poster="assets/poster.png" muted playsinline preload="auto"></video>
+  <div class="veil"></div>
+  <div class="vignette"></div>
+  <div class="grain"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#top" data-jump="0">
+      <img src="assets/logo.webp" alt="">
+      <span>TerrikonTech <b>Cowork</b></span>
+    </a>
+    <nav class="nav">
+      <button data-jump="1">Возможности</button>
+      <button data-jump="7">Модели</button>
+      <button data-jump="10">Тарифы</button>
+      <button data-jump="9">Развёртывание</button>
+      <button data-jump="13">Контакты</button>
+    </nav>
+    <div class="top-actions">
+      <a class="login" href="https://terrikon-cowork.ru/me" target="_blank" rel="noopener">Войти</a>
+      <a class="cta" href="https://terrikon-cowork.ru/me" target="_blank" rel="noopener">Начать работу</a>
+    </div>
+  </header>
+
+  <main class="beats" id="beats">
+
+    <!-- 0. HERO -->
+    <section class="beat hero" data-start="0" data-end="4.4">
+      <div class="badge">Облако или ваш контур</div>
+      <h2>Делегируйте работу<br>ИИ-агентам</h2>
+      <p class="lead">Сотрудники делегируют рутину, агенты разбирают документы, базы знаний, корпоративные системы и код. Работает и для команды, и для одного человека — на популярных моделях.</p>
+      <div class="beat-cta">
+        <a class="btn primary" href="https://terrikon-cowork.ru/me" target="_blank" rel="noopener">Начать работу</a>
+        <button class="btn" data-jump="2">Как это работает</button>
+        <button class="btn" data-jump="12">Скачать приложение</button>
+      </div>
+      <div class="hint">Листайте вниз <span>↓</span></div>
+    </section>
+
+    <!-- 1. ОТДЕЛЫ -->
+    <section class="beat" data-start="4.4" data-end="7.8">
+      <div class="kicker">Возможности · по отделам</div>
+      <h3 class="big">ИИ забирает рутину у отделов</h3>
+      <p class="text">Отделы — не единственные, кому коворк снимает рутину. Коворк не только для компаний: один человек получает ту же среду, а агент так же берёт его задачи и код.</p>
+      <div class="grid2 depts">
+        <div class="card"><h4>HR и кадры</h4><p>Резюме, офферы, адаптация новичков.</p></div>
+        <div class="card"><h4>Бухгалтерия</h4><p>Акты, первичка, банковские выписки.</p></div>
+        <div class="card"><h4>Service Desk</h4><p>Первая линия, доступы, инциденты.</p></div>
+        <div class="card"><h4>Закупки</h4><p>Сравнение КП, проверка контрагентов.</p></div>
+      </div>
+      <div class="beat-cta"><button class="btn" data-jump="2">Дальше: три шага →</button></div>
+    </section>
+
+    <!-- 2. ТРИ ШАГА -->
+    <section class="beat" data-start="7.8" data-end="11.2">
+      <div class="kicker">Как это работает</div>
+      <h3 class="big">Три шага агента</h3>
+      <div class="step"><span class="num">01</span><div><h3>Получают задачу</h3><p>Словами, без шаблонов и инструкций.</p></div></div>
+      <div class="step"><span class="num">02</span><div><h3>Идут за данными</h3><p>1С, CRM, почта, база знаний — сами.</p></div></div>
+      <div class="step"><span class="num">03</span><div><h3>Отдают результат</h3><p>Отчёт, письмо, реестр, выгрузка или код.</p></div></div>
+      <div class="beat-cta"><button class="btn" data-jump="3">Дальше: одна среда →</button></div>
+    </section>
+
+    <!-- 3. ОДНА СРЕДА -->
+    <section class="beat wide" data-start="11.2" data-end="15.0">
+      <div class="kicker">Возможности · одна среда</div>
+      <h3 class="big">Одна среда для агентов и команды</h3>
+      <div class="grid2">
+        <div class="card">
+          <h4>Единая среда</h4>
+          <p>Сотрудник ставит задачу, агент достаёт данные из систем компании.</p>
+          <div class="term" aria-hidden="true">
+            <div class="term-bar"><i></i><i></i><i></i><span>cowork — agent</span></div>
+            <pre>cowork@terrikon:~/agent $ cowork run "бриф по клиенту, Q3"
+[1/3] 1С:ERP — реестры ............. ok
+[2/3] архив договоров .............. ok
+[3/3] CRM — карточка клиента ....... ok
+→ отчёт собран: 3 файла, 42 стр.</pre>
+          </div>
+        </div>
+        <div class="card">
+          <h4>Одна паутина на всех</h4>
+          <p>Компьютеры команды собираются в общую сеть коворка: с любой машины видны файлы, задачи и агенты коллег. Нужен файл — берёте его у коллеги, нужно доделать отчёт — правите его копию, а считает всё та машина, где стоят нужные программы.</p>
+          <div class="caption">отчёт считается там, где стоит 1С</div>
+        </div>
+      </div>
+      <div class="beat-cta"><button class="btn" data-jump="4">Дальше: что ещё умеет →</button></div>
+    </section>
+
+    <!-- 4. ЧТО ЕЩЁ УМЕЕТ -->
+    <section class="beat" data-start="15.0" data-end="18.4">
+      <div class="kicker">Возможности · 03–06</div>
+      <div class="grid2">
+        <div class="card">
+          <h4>Пишет код</h4>
+          <p>Разбирает чужой код и логи, правит баги, пишет тесты, скрипты и миграции — тем же агентом, что ведёт документы. Код не отдельный инструмент, а ещё одна задача в том же чате.</p>
+        </div>
+        <div class="card">
+          <h4>Знания компании</h4>
+          <p>Регламенты, договоры и переписка — источники ответов.</p>
+        </div>
+        <div class="card">
+          <h4>И одному человеку</h4>
+          <p>Коворк не только для компаний: если работаете сами, берёте ту же среду без отдела и согласований. Тариф X1 — ровно про это.</p>
+        </div>
+        <div class="card">
+          <h4>Лимиты на виду</h4>
+          <p>Спидометр обоих окон — в чате и в кабинете: видно, сколько израсходовано и когда сброс.</p>
+        </div>
+      </div>
+      <div class="beat-cta"><button class="btn" data-jump="5">Дальше: оплата и контур →</button></div>
+    </section>
+
+    <!-- 5. ОПЛАТА / КОНТУР -->
+    <section class="beat" data-start="18.4" data-end="21.8">
+      <div class="kicker">Возможности · 05–08</div>
+      <div class="grid2">
+        <div class="card">
+          <h4>Оплата за места</h4>
+          <p>Цена плана фиксированная — за людей, а не за объём работы агентов.</p>
+        </div>
+        <div class="card">
+          <h4>Облако или ваш контур</h4>
+          <p>В облаке коворк работает сразу. Развернём в контуре организации, если так удобнее, — по договорённости.</p>
+        </div>
+      </div>
+      <div class="beat-cta"><button class="btn" data-jump="6">Дальше: код внутри коворка →</button></div>
+    </section>
+
+    <!-- 6. КОД ВНУТРИ КОВОРКА -->
+    <section class="beat wide" data-start="21.8" data-end="25.8">
+      <div class="kicker">Разработка · код внутри коворка</div>
+      <h3 class="big">Код внутри коворка</h3>
+      <p class="text">Инструменты для кода — продолжение коворка, а не отдельный продукт. Агент открывает настоящий проект, читает файлы, запускает команды и правит код. Задача ставится словами, а вход, модель и окна лимита — те же, что в чате и в приложении.</p>
+      <div class="grid2">
+        <div class="card">
+          <h4>Terrikon Code <span class="soon">Скоро</span></h4>
+          <p>Агент в терминале рядом с репозиторием: задача словами, чтение и правка файлов, запуск команд и тестов. Основа — открытый OpenCode, переработанный под бренд и коворк. Тот же вход, подписка и окна лимита; модель — выбранная в коворке, отдельных ключей не нужно. Рабочее название — Terrikon Code, окончательное имя выберем до выпуска.</p>
+        </div>
+        <div class="card">
+          <h4>Расширение VS Code <span class="soon">Скоро</span></h4>
+          <p>Агент внутри редактора: задача из панели VS Code, правки видны диффом прямо в открытом проекте до того, как вы их примете. Модель та же, аккаунт и лимиты общие с чатом и приложением; панель показывает ход работы и файлы, которых коснулся агент.</p>
+        </div>
+      </div>
+      <p class="text small"><b>Сейчас.</b> Пока терминал и редактор готовятся, задачи по коду уже живут в чате и в приложении: агент читает файлы, запускает команды в своей рабочей папке и собирает готовые файлы в карточку под ответом. <b>Локально или на стенде:</b> приложение открыто — агент работает с файлами компьютера; закрыто — задача идёт на стенде, и ответ прямо говорит, что файлов компьютера агент не видел.</p>
+      <div class="beat-cta"><button class="btn" data-jump="7">Дальше: модели →</button></div>
+    </section>
+
+    <!-- 7. МОДЕЛИ -->
+    <section class="beat wide" data-start="25.8" data-end="30.4">
+      <div class="kicker">Модели на выбор</div>
+      <p class="text">Подписка открывает всю витрину: под рутину берут быструю модель, под сложный разбор — флагманскую. Модель выбирается в чате, кабинет показывает тот же список.</p>
+      <div class="chips providers">
+        <span class="chip">DeepSeek</span><span class="chip">Anthropic</span><span class="chip">OpenAI</span><span class="chip">Google</span><span class="chip">Z.ai</span><span class="chip">Qwen</span><span class="chip">MoonshotAI</span><span class="chip">xAI</span><span class="chip">Xiaomi</span><span class="chip">Sber</span><span class="chip">Yandex</span>
+      </div>
+      <div class="models">
+        <div class="model"><b>DeepSeek V4.1 Flash</b><i>Ходовая модель: длинные файлы и поток мелких задач.</i><span>DeepSeek · контекст 1 млн · ответ до 262 144</span></div>
+        <div class="model"><b>Claude Opus 5.5</b><i>Флагман: сложный разбор, код, длинные цепочки шагов.</i><span>Anthropic · контекст 1 млн · ответ до 128 000</span></div>
+        <div class="model"><b>Claude Sonnet 5.5</b><i>Баланс качества и скорости: код и документы каждый день.</i><span>Anthropic · контекст 1 млн · ответ до 128 000</span></div>
+        <div class="model"><b>GPT-6 Luna</b><i>Тексты, переписка, разбор документов.</i><span>OpenAI · контекст 1 млн · ответ до 128 000</span></div>
+        <div class="model"><b>Gemini 3.8 Flash</b><i>Быстрая и всеядная: картинки, звук, видео и код.</i><span>Google · контекст 1 млн · ответ до 65 536</span></div>
+        <div class="model"><b>GLM 5.3</b><i>Код и таблицы, очень длинный ответ.</i><span>Z.ai · контекст 1 млн · ответ до 943 718</span></div>
+        <div class="model"><b>Qwen3.8 Max</b><i>Разбор материалов и видео, длинная работа над задачей.</i><span>Qwen · контекст 1 млн · ответ до 131 072</span></div>
+        <div class="model"><b>Kimi K3</b><i>Долгие задачи с инструментами и большими файлами.</i><span>MoonshotAI · контекст 1 млн · ответ до 943 718</span></div>
+        <div class="model"><b>Grok 4.7</b><i>Программирование и длинные агентные задачи.</i><span>xAI · контекст 500 тыс · ответ до 450 000</span></div>
+        <div class="model"><b>DeepSeek V4 Pro</b><i>Рассуждения и код там, где Flash ошибается.</i><span>DeepSeek · контекст 1 млн · ответ до 384 000</span></div>
+        <div class="model"><b>MiMo V2.6 Flash</b><i>Лёгкая и быстрая: короткие задачи и разбор кода.</i><span>Xiaomi · контекст 1 млн · ответ до 131 072</span></div>
+        <div class="model"><b>GigaChat 2 Max</b><i>Русский язык и картинки: письма, документы, отчёты.</i><span>Sber · контекст 128 тыс · ответ до 32 768</span></div>
+        <div class="model"><b>YandexGPT 5.1 Pro</b><i>Русские тексты и ответы по корпоративным знаниям.</i><span>Yandex · контекст 32 тыс · ответ до 32 768</span></div>
+      </div>
+      <p class="note">Отдельно за токены платить не нужно: подписка ограничивает только окна лимита. Нужен полностью закрытый контур — стенд ставится внутри вашей сети, и наружу не уходит ничего.</p>
+      <div class="beat-cta"><button class="btn" data-jump="8">Дальше: цифры →</button></div>
+    </section>
+
+    <!-- 8. ЦИФРЫ -->
+    <section class="beat wide" data-start="30.4" data-end="33.8">
+      <div class="kicker">Цифры у клиентов</div>
+      <div class="metrics">
+        <div class="metric"><b>2×</b><span>Быстрее задачи</span></div>
+        <div class="metric"><b>20%</b><span>Меньше штата</span></div>
+        <div class="metric"><b>24/7</b><span>Работают всегда</span></div>
+        <div class="metric"><b>3 мес</b><span>До ROI</span></div>
+      </div>
+      <div class="cases">
+        <div class="case"><b>−93%</b><span>сокращение времени на поиск кандидата</span><p>Агент читает резюме и готовит заключение по кандидату.</p><em>HR · Промышленность</em></div>
+        <div class="case"><b>200+</b><span>часов сэкономлено в месяц</span><p>KPI по 12 параметрам диалога вместо ручной оценки звонков.</p><em>Аналитика · Авторитейл</em></div>
+        <div class="case"><b>90%</b><span>консультаций автоматизировано</span><p>Помощник по объектам: отвечает и зовёт на встречу.</p><em>Сервис · Девелопмент</em></div>
+      </div>
+      <div class="beat-cta"><button class="btn" data-jump="9">Дальше: безопасность →</button></div>
+    </section>
+
+    <!-- 9. БЕЗОПАСНОСТЬ -->
+    <section class="beat" data-start="33.8" data-end="37.0">
+      <div class="kicker">Развёртывание</div>
+      <h3 class="big">Контур остаётся вашим</h3>
+      <div class="grid2">
+        <div class="card">
+          <h4>Развёртывание у вас</h4>
+          <p>Ставим коворк на серверах организации по договорённости — рядом с 1С, CRM и почтой. Это не обязательное условие: в облаке всё работает сразу.</p>
+        </div>
+        <div class="card">
+          <h4>152-ФЗ и TLS</h4>
+          <p>Шифрование, ролевой доступ, защита от DDoS.</p>
+        </div>
+        <div class="card">
+          <h4>On-premise</h4>
+          <p>При локальной установке данные и документы не выходят из вашей сети.</p>
+        </div>
+      </div>
+      <div class="beat-cta"><button class="btn" data-jump="10">Дальше: тарифы →</button></div>
+    </section>
+
+    <!-- 10. ТАРИФЫ -->
+    <section class="beat wide pricing" data-start="37.0" data-end="41.4">
+      <div class="kicker">Тарифы</div>
+      <p class="text">Подписка на месяц, без пополнений. Цифра в названии — объём тарифа: X1 — одному человеку, X5, X10 и X20 — команде. Организациям с большим числом людей — договорной тариф «Свой».</p>
+      <div class="plans">
+        <div class="plan">
+          <b>X1</b><div class="price">2 000 ₽ <i>в месяц</i></div>
+          <a class="btn primary" href="https://t.me/TerrikonTech_bot?start=x1" target="_blank" rel="noopener">Оформить</a>
+        </div>
+        <div class="plan hot">
+          <b>X5 <span class="tag">Берут чаще всего</span></b><div class="price">5 000 ₽ <i>в месяц</i></div>
+          <a class="btn primary" href="https://t.me/TerrikonTech_bot?start=x5" target="_blank" rel="noopener">Оформить</a>
+        </div>
+        <div class="plan" data-plan-box>
+          <b>X10 / X20</b>
+          <div class="seg"><button type="button" class="on" data-plan="10">X10</button><button type="button" data-plan="20">X20</button></div>
+          <div class="price" data-plan-price>10 000 ₽ <i>в месяц</i></div>
+          <a class="btn primary" data-plan-link href="https://t.me/TerrikonTech_bot?start=x10" target="_blank" rel="noopener">Оформить</a>
+        </div>
+        <div class="plan">
+          <b>Свой</b><div class="price">по запросу</div>
+          <p>Организациям: много людей, локальная установка по договорённости, счёт и закрывающие документы.</p>
+          <a class="btn" href="https://t.me/TerrikonTech_bot" target="_blank" rel="noopener">Написать в бот</a>
+        </div>
+      </div>
+      <p class="note">Оплачивая, принимаю <a href="https://terrikon-cowork.ru/landing/legal/terms.html" target="_blank" rel="noopener">Пользовательское соглашение</a> и <a href="https://terrikon-cowork.ru/landing/legal/subscription.html" target="_blank" rel="noopener">Правила подписки</a>.</p>
+      <p class="note"><b>Оплата банковской картой.</b> Принимаем карты МИР, Visa, Mastercard. Оплата проходит на защищённой странице платёжного сервиса; возврат — по <a href="https://terrikon-cowork.ru/landing/legal/subscription.html" target="_blank" rel="noopener">правилам подписки</a>. Пополнений нет: подписка ограничивает только окна лимита, отдельно за токены платить не нужно. Оформление, счёт и закрывающие документы — в боте.</p>
+      <div class="beat-cta"><button class="btn" data-jump="11">Дальше: вопросы →</button></div>
+    </section>
+
+    <!-- 11. FAQ -->
+    <section class="beat" data-start="41.4" data-end="45.4">
+      <div class="kicker">Коротко о главном</div>
+      <h3 class="big">Частые вопросы</h3>
+      <div class="faq-box">
+        <details><summary>Как получить доступ к платформе?</summary><p>По заявке: напишите в боте — оставьте контакт и расскажите про задачи, создадим рабочее место и покажем агентов на ваших процессах.</p></details>
+        <details><summary>Это только для компаний?</summary><p>Нет. Коворк работает и для одного человека: та же среда, тот же чат, та же витрина моделей — без отдела и согласований. Тариф X1 как раз про это.</p></details>
+        <details><summary>Пишет ли коворк код?</summary><p>Да, и это не отдельный режим: агент разбирает чужой код и логи, правит баги, пишет тесты, скрипты и миграции — в том же чате, где ведёт документы и отчёты.</p></details>
+        <details><summary>Как машины команды работают вместе?</summary><p>Компьютеры сотрудников собираются в одну сеть коворка — общую паутину. С любой машины видны файлы, задачи и агенты коллег: можно взять файл у коллеги, доделать его отчёт или запустить работу на машине, где стоят нужные программы.</p></details>
+        <details><summary>Где хранятся данные компании?</summary><p>В облаке коворка, а при локальной установке — в вашем контуре: данные не покидают сеть организации.</p></details>
+        <details><summary>На каких моделях работают агенты?</summary><p>Витрина — в разделе «Модели»: популярные модели (DeepSeek, Claude, GPT, GLM, Qwen и другие) плюс локальные на нашем железе, если нужен полностью закрытый контур.</p></details>
+        <details><summary>Обязательно ли разворачивать коворк на наших серверах?</summary><p>Нет, это по желанию и по договорённости. Коворк работает в облаке сразу; локальную установку делаем, если организация хочет держать всё у себя — рядом с 1С, CRM и почтой.</p></details>
+        <details><summary>Как считается стоимость?</summary><p>Подписка на месяц за тариф целиком: X1 — 2 000 ₽, X5 — 5 000 ₽, X10 — 10 000 ₽, X20 — 20 000 ₽. Пополнений нет, объём работы агентов ограничивают только окна лимита.</p></details>
+      </div>
+      <div class="beat-cta"><button class="btn" data-jump="12">Дальше: приложение →</button></div>
+    </section>
+
+    <!-- 12. ПРИЛОЖЕНИЕ -->
+    <section class="beat wide" data-start="45.4" data-end="49.2">
+      <div class="kicker">Приложение для компьютера</div>
+      <h3 class="big">Тот же коворк, только отдельным окном</h3>
+      <p class="text">Агент коворка работает в приложении на вашем компьютере — с вашими файлами и программами, а важные действия сначала спрашивает у вас. Чат открывается только в приложении; в браузере остаётся кабинет. Пароль спрашивается один раз, вход переживает обновления; о новой версии приложение скажет само.</p>
+      <div class="dl-grid">
+        <a class="dl" href="https://terrikon-cowork.ru/download/TerrikonTech-Cowork-Native-0.5.104-mac-arm64.dmg" target="_blank" rel="noopener"><b>macOS Apple Silicon</b><span>.dmg · скачать</span></a>
+        <a class="dl" href="https://terrikon-cowork.ru/download/TerrikonTech-Cowork-Native-0.5.105-win-x64-setup.exe" target="_blank" rel="noopener"><b>Windows 10 и 11, 64 бита</b><span>.exe · скачать</span></a>
+        <a class="dl" href="https://terrikon-cowork.ru/download/TerrikonTech-Cowork-Native-0.5.103-linux-amd64.deb" target="_blank" rel="noopener"><b>Astra / Debian .deb, 64 бита</b><span>.deb · скачать</span></a>
+        <a class="dl" href="https://terrikon-cowork.ru/download/TerrikonTech-Cowork-Native-0.5.103-linux-x86_64.AppImage" target="_blank" rel="noopener"><b>Linux AppImage, без установки</b><span>AppImage · скачать</span></a>
+      </div>
+      <p class="note"><b>Astra Linux:</b> ставится как обычный deb — <code>sudo dpkg -i TerrikonTech-Cowork-*-linux-x64.deb</code> или двойным кликом из Центра приложений. <b>AppImage:</b> сделать исполняемым (<code>chmod +x</code>) и запустить.</p>
+      <p class="note">Сборка пока без подписи: при первом запуске система попросит подтвердить открытие — macOS: правый клик по приложению → «Открыть»; Windows: «Подробнее» → «Выполнить в любом случае». Дальше внутри приложения обычный вход в коворк.</p>
+      <div class="beat-cta"><button class="btn" data-jump="13">Дальше: начать →</button></div>
+    </section>
+
+    <!-- 13. ФИНАЛ / КОНТАКТЫ -->
+    <section class="beat wide final-beat" data-start="49.2" data-end="54.6">
+      <div class="kicker">Начните с одной задачи</div>
+      <h3 class="big">Начните с одной задачи</h3>
+      <p class="text">Заходите в бот: оставьте контакт, напишите задачи и вопросы — подключим и покажем агентов на ваших процессах.</p>
+      <div class="beat-cta">
+        <a class="btn primary" href="https://t.me/TerrikonTech_bot" target="_blank" rel="noopener">Оформить в боте</a>
+        <button class="btn" data-jump="12">Скачать приложение</button>
+      </div>
+      <p class="note">Оплачивая, принимаю <a href="https://terrikon-cowork.ru/landing/legal/terms.html" target="_blank" rel="noopener">Пользовательское соглашение</a> и <a href="https://terrikon-cowork.ru/landing/legal/subscription.html" target="_blank" rel="noopener">Правила подписки</a>. Ранний доступ — в Телеграме <b>@TerrikonTech_bot</b>.</p>
+      <div class="footer">
+        <div>
+          <h5>Платформа</h5>
+          <button data-jump="1">Возможности</button><button data-jump="2">Как это работает</button><button data-jump="9">Безопасность</button>
+          <a href="https://terrikon-cowork.ru/me" target="_blank" rel="noopener">Войти</a>
+        </div>
+        <div>
+          <h5>Сценарии</h5>
+          <button data-jump="1">HR и кадры</button><button data-jump="1">Бухгалтерия</button><button data-jump="1">Service Desk</button><button data-jump="1">Закупки</button><button data-jump="4">Разработка и код</button>
+        </div>
+        <div>
+          <h5>Контакты</h5>
+          <a href="https://t.me/TerrikonTech_bot" target="_blank" rel="noopener">Telegram бот коворка, @TerrikonTech_bot</a>
+          <a href="mailto:Terrikon-tech@yandex.ru">Почта Terrikon-tech@yandex.ru</a>
+          <a href="https://terrikon-cowork.ru/landing/legal/contacts.html" target="_blank" rel="noopener">Поддержка: все каналы связи</a>
+        </div>
+        <div>
+          <h5>Документы</h5>
+          <a href="https://terrikon-cowork.ru/landing/legal/guide.html" target="_blank" rel="noopener">Руководство</a>
+          <a href="https://terrikon-cowork.ru/landing/ai-facts.html" target="_blank" rel="noopener">О продукте</a>
+          <a href="https://terrikon-cowork.ru/landing/legal/faq.html" target="_blank" rel="noopener">Частые вопросы</a>
+          <a href="https://terrikon-cowork.ru/landing/legal/terms.html" target="_blank" rel="noopener">Пользовательское соглашение</a>
+          <a href="https://terrikon-cowork.ru/landing/legal/privacy.html" target="_blank" rel="noopener">Персональные данные</a>
+          <a href="https://terrikon-cowork.ru/landing/legal/subscription.html" target="_blank" rel="noopener">Подписка и возвраты</a>
+          <a href="https://terrikon-cowork.ru/landing/legal/security.html" target="_blank" rel="noopener">Безопасность и соответствие</a>
+          <a href="https://terrikon-cowork.ru/landing/legal/contractor-nda.html" target="_blank" rel="noopener">NDA для подрядчиков</a>
+          <a href="https://terrikon-cowork.ru/landing/legal/contractor-dpa.html" target="_blank" rel="noopener">Поручение на обработку данных</a>
+          <a href="https://terrikon-cowork.ru/landing/legal/index.html" target="_blank" rel="noopener">Все документы</a>
+        </div>
+      </div>
+      <p class="legal">Коворк с ИИ-агентами — для команды и для одного человека: документы, базы знаний, корпоративные системы, код. © TerrikonTech Cowork. ИП Зотов Олег Русланович · ИНН 614339199406 · ОГРНИП 326930100045632 · <a href="mailto:Terrikon-tech@yandex.ru">Terrikon-tech@yandex.ru</a> · <a href="tel:+79493437657">+7 949 343-76-57</a> · Облако или ваш контур — по договорённости.</p>
+    </section>
+
+  </main>
+
+  <div class="route">
+    <div class="route-bar"><i id="routeFill"></i></div>
+    <div class="route-dots" id="routeDots">
+      <button data-jump="0">Старт</button>
+      <button data-jump="1">Отделы</button>
+      <button data-jump="2">Шаги</button>
+      <button data-jump="3">Среда</button>
+      <button data-jump="4">Умения</button>
+      <button data-jump="5">Оплата</button>
+      <button data-jump="6">Код</button>
+      <button data-jump="7">Модели</button>
+      <button data-jump="8">Цифры</button>
+      <button data-jump="9">Контур</button>
+      <button data-jump="10">Тарифы</button>
+      <button data-jump="11">FAQ</button>
+      <button data-jump="12">App</button>
+      <button data-jump="13">Финал</button>
+    </div>
+  </div>
+  <div class="timecode" id="timecode">00:00 / 00:35</div>
+
+  <div id="scroll-space" aria-hidden="true"></div>
+  <script src="app.js"></script>
+</body>
+</html>
