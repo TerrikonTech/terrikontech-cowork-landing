@@ -115,7 +115,7 @@
 
   function maxScroll(){ return Math.max(1, document.documentElement.scrollHeight - window.innerHeight); }
   function clamp01(x){ return Math.max(0, Math.min(1, x)); }
-  function fmt(s){ s = Math.max(0, s); const m = Math.floor(s / 60), r = Math.floor(s % 60); return String(m).padStart(2, '0') + ':' + String(r).padStart(2, '0'); }
+  function fmt(s){ s = Math.max(0, Math.round(s)); const m = Math.floor(s / 60), r = s % 60; return String(m).padStart(2, '0') + ':' + String(r).padStart(2, '0'); }
 
   function replay(idx){
     const b = beats[idx];
@@ -234,13 +234,7 @@
           v.currentTime = Math.min(want, vEnd);
         }
       }
-      // после конца ролика — очень медленный наезд, чтобы финальный кадр не был «мёртвым»
-      if (t > vEnd && TOTAL > vEnd) {
-        const k = clamp01((t - vEnd) / (TOTAL - vEnd));
-        v.style.transform = 'scale(' + (1 + 0.075 * k).toFixed(4) + ')';
-      } else if (v.style.transform) {
-        v.style.transform = '';
-      }
+      if (v.style.transform) v.style.transform = '';
     } catch(e){}
 
     let idx = 0;
